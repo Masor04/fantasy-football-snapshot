@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:45:13.395Z",
+  "generated_at": "2026-12-19T16:45:13.386Z",
   "nfl_state": {
     "season": "2026",
     "season_type": "regular",
@@ -1149,21 +1149,21 @@
           "search_rank": 690
         },
         {
-          "player_id": "12492",
-          "full_name": "Pat Bryant",
-          "position": "WR",
+          "player_id": "9506",
+          "full_name": "Sean Tucker",
+          "position": "RB",
           "fantasy_positions": [
-            "WR"
+            "RB"
           ],
-          "team": "DEN",
+          "team": "TB",
           "status": "Active",
           "injury_status": null,
           "injury_body_part": null,
           "injury_notes": null,
           "practice_participation": null,
           "depth_chart_order": 1,
-          "depth_chart_position": "SWR",
-          "search_rank": 172
+          "depth_chart_position": "RB",
+          "search_rank": 155
         },
         {
           "player_id": "5119",
@@ -1244,6 +1244,23 @@
           "depth_chart_order": 6,
           "depth_chart_position": "TE",
           "search_rank": 141
+        },
+        {
+          "player_id": "12492",
+          "full_name": "Pat Bryant",
+          "position": "WR",
+          "fantasy_positions": [
+            "WR"
+          ],
+          "team": "DEN",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 1,
+          "depth_chart_position": "SWR",
+          "search_rank": 172
         },
         {
           "player_id": "13317",
@@ -1363,23 +1380,6 @@
           "depth_chart_order": 2,
           "depth_chart_position": "LWR",
           "search_rank": 111
-        },
-        {
-          "player_id": "9506",
-          "full_name": "Sean Tucker",
-          "position": "RB",
-          "fantasy_positions": [
-            "RB"
-          ],
-          "team": "TB",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 1,
-          "depth_chart_position": "RB",
-          "search_rank": 155
         }
       ],
       "reserve": [
@@ -9869,7 +9869,7 @@
   "trending": {
     "available_adds": [
       {
-        "count": 247384,
+        "count": 238532,
         "player": {
           "player_id": "7694",
           "full_name": "Tommy Tremble",
@@ -9889,7 +9889,7 @@
         }
       },
       {
-        "count": 148914,
+        "count": 102807,
         "player": {
           "player_id": "12500",
           "full_name": "Quinn Ewers",
@@ -9909,7 +9909,7 @@
         }
       },
       {
-        "count": 81756,
+        "count": 78741,
         "player": {
           "player_id": "11435",
           "full_name": "Emanuel Wilson",
@@ -9929,7 +9929,20 @@
         }
       },
       {
-        "count": 60368,
+        "count": 56364,
+        "player": {
+          "player_id": "WAS",
+          "full_name": "Washington Commanders",
+          "position": "DEF",
+          "fantasy_positions": [
+            "DEF"
+          ],
+          "team": "WAS",
+          "injury_status": null
+        }
+      },
+      {
+        "count": 44976,
         "player": {
           "player_id": "12524",
           "full_name": "Shedeur Sanders",
@@ -9949,20 +9962,7 @@
         }
       },
       {
-        "count": 57855,
-        "player": {
-          "player_id": "WAS",
-          "full_name": "Washington Commanders",
-          "position": "DEF",
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "team": "WAS",
-          "injury_status": null
-        }
-      },
-      {
-        "count": 35560,
+        "count": 35656,
         "player": {
           "player_id": "13424",
           "full_name": "Seth McGowan",
@@ -9982,7 +9982,20 @@
         }
       },
       {
-        "count": 34912,
+        "count": 23055,
+        "player": {
+          "player_id": "HOU",
+          "full_name": "Houston Texans",
+          "position": "DEF",
+          "fantasy_positions": [
+            "DEF"
+          ],
+          "team": "HOU",
+          "injury_status": null
+        }
+      },
+      {
+        "count": 23032,
         "player": {
           "player_id": "1373",
           "full_name": "Geno Smith",
@@ -10002,40 +10015,7 @@
         }
       },
       {
-        "count": 26440,
-        "player": {
-          "player_id": "HOU",
-          "full_name": "Houston Texans",
-          "position": "DEF",
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "team": "HOU",
-          "injury_status": null
-        }
-      },
-      {
-        "count": 24328,
-        "player": {
-          "player_id": "11562",
-          "full_name": "Spencer Rattler",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "NO",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
-          "search_rank": 686
-        }
-      },
-      {
-        "count": 22833,
+        "count": 22113,
         "player": {
           "player_id": "3271",
           "full_name": "Tyler Higbee",
@@ -10055,7 +10035,7 @@
         }
       },
       {
-        "count": 20576,
+        "count": 20624,
         "player": {
           "player_id": "1433",
           "full_name": "Brandon McManus",
@@ -10075,7 +10055,27 @@
         }
       },
       {
-        "count": 19228,
+        "count": 19096,
+        "player": {
+          "player_id": "11562",
+          "full_name": "Spencer Rattler",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "NO",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 1,
+          "depth_chart_position": "QB",
+          "search_rank": 686
+        }
+      },
+      {
+        "count": 15224,
         "player": {
           "player_id": "11648",
           "full_name": "Kedon Slovis",
@@ -10095,27 +10095,7 @@
         }
       },
       {
-        "count": 15260,
-        "player": {
-          "player_id": "4144",
-          "full_name": "Jonnu Smith",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "GB",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 1,
-          "depth_chart_position": "TE",
-          "search_rank": 695
-        }
-      },
-      {
-        "count": 14735,
+        "count": 14721,
         "player": {
           "player_id": "11762",
           "full_name": "Anthony Gould",
@@ -10135,7 +10115,27 @@
         }
       },
       {
-        "count": 14231,
+        "count": 14294,
+        "player": {
+          "player_id": "4144",
+          "full_name": "Jonnu Smith",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "GB",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 1,
+          "depth_chart_position": "TE",
+          "search_rank": 695
+        }
+      },
+      {
+        "count": 13685,
         "player": {
           "player_id": "CLE",
           "full_name": "Cleveland Browns",
@@ -10148,40 +10148,7 @@
         }
       },
       {
-        "count": 12818,
-        "player": {
-          "player_id": "NYJ",
-          "full_name": "New York Jets",
-          "position": "DEF",
-          "fantasy_positions": [
-            "DEF"
-          ],
-          "team": "NYJ",
-          "injury_status": null
-        }
-      },
-      {
-        "count": 12690,
-        "player": {
-          "player_id": "4943",
-          "full_name": "Sam Darnold",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "SEA",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
-          "search_rank": 92
-        }
-      },
-      {
-        "count": 12340,
+        "count": 12930,
         "player": {
           "player_id": "11237",
           "full_name": "Jacob Saylors",
@@ -10201,7 +10168,20 @@
         }
       },
       {
-        "count": 12250,
+        "count": 12418,
+        "player": {
+          "player_id": "NYJ",
+          "full_name": "New York Jets",
+          "position": "DEF",
+          "fantasy_positions": [
+            "DEF"
+          ],
+          "team": "NYJ",
+          "injury_status": null
+        }
+      },
+      {
+        "count": 11536,
         "player": {
           "player_id": "9754",
           "full_name": "Quentin Johnston",
@@ -10221,7 +10201,7 @@
         }
       },
       {
-        "count": 10165,
+        "count": 9690,
         "player": {
           "player_id": "NO",
           "full_name": "New Orleans Saints",
@@ -10234,15 +10214,15 @@
         }
       },
       {
-        "count": 6450,
+        "count": 8979,
         "player": {
-          "player_id": "829",
-          "full_name": "Andy Dalton",
+          "player_id": "4943",
+          "full_name": "Sam Darnold",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "ATL",
+          "team": "SEA",
           "status": "Active",
           "injury_status": null,
           "injury_body_part": null,
@@ -10250,11 +10230,11 @@
           "practice_participation": null,
           "depth_chart_order": 1,
           "depth_chart_position": "QB",
-          "search_rank": 657
+          "search_rank": 92
         }
       },
       {
-        "count": 6360,
+        "count": 6030,
         "player": {
           "player_id": "1264",
           "full_name": "Justin Tucker",
@@ -10274,7 +10254,7 @@
         }
       },
       {
-        "count": 6182,
+        "count": 5982,
         "player": {
           "player_id": "GB",
           "full_name": "Green Bay Packers",
@@ -10287,27 +10267,7 @@
         }
       },
       {
-        "count": 5814,
-        "player": {
-          "player_id": "6865",
-          "full_name": "Colby Parkinson",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "LAR",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 2,
-          "depth_chart_position": "TE",
-          "search_rank": 136
-        }
-      },
-      {
-        "count": 5640,
+        "count": 5585,
         "player": {
           "player_id": "3155",
           "full_name": "Laquon Treadwell",
@@ -10327,7 +10287,27 @@
         }
       },
       {
-        "count": 5356,
+        "count": 5466,
+        "player": {
+          "player_id": "6865",
+          "full_name": "Colby Parkinson",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "LAR",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "TE",
+          "search_rank": 136
+        }
+      },
+      {
+        "count": 5228,
         "player": {
           "player_id": "11655",
           "full_name": "Tyrone Tracy Jr.",
@@ -10347,7 +10327,7 @@
         }
       },
       {
-        "count": 5196,
+        "count": 5144,
         "player": {
           "player_id": "11583",
           "full_name": "Jonathon Brooks",
@@ -10367,7 +10347,7 @@
         }
       },
       {
-        "count": 5050,
+        "count": 4960,
         "player": {
           "player_id": "3678",
           "full_name": "Wil Lutz",
@@ -10387,15 +10367,15 @@
         }
       },
       {
-        "count": 4824,
+        "count": 4754,
         "player": {
-          "player_id": "4972",
-          "full_name": "Mason Rudolph",
+          "player_id": "829",
+          "full_name": "Andy Dalton",
           "position": "QB",
           "fantasy_positions": [
             "QB"
           ],
-          "team": "PIT",
+          "team": "ATL",
           "status": "Active",
           "injury_status": null,
           "injury_body_part": null,
@@ -10403,11 +10383,11 @@
           "practice_participation": null,
           "depth_chart_order": 1,
           "depth_chart_position": "QB",
-          "search_rank": 655
+          "search_rank": 657
         }
       },
       {
-        "count": 4617,
+        "count": 4554,
         "player": {
           "player_id": "DET",
           "full_name": "Detroit Lions",
@@ -10420,7 +10400,7 @@
         }
       },
       {
-        "count": 4172,
+        "count": 4165,
         "player": {
           "player_id": "12502",
           "full_name": "Gunnar Helm",
@@ -10440,27 +10420,7 @@
         }
       },
       {
-        "count": 4144,
-        "player": {
-          "player_id": "8161",
-          "full_name": "Malik Willis",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "MIA",
-          "status": "Inactive",
-          "injury_status": "IR",
-          "injury_body_part": "Groin",
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
-          "search_rank": 122
-        }
-      },
-      {
-        "count": 3820,
+        "count": 3705,
         "player": {
           "player_id": "8110",
           "full_name": "Jake Ferguson",
@@ -10480,7 +10440,7 @@
         }
       },
       {
-        "count": 3762,
+        "count": 3672,
         "player": {
           "player_id": "BAL",
           "full_name": "Baltimore Ravens",
@@ -10493,27 +10453,7 @@
         }
       },
       {
-        "count": 3609,
-        "player": {
-          "player_id": "6528",
-          "full_name": "Joey Slye",
-          "position": "K",
-          "fantasy_positions": [
-            "K"
-          ],
-          "team": "TEN",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 1,
-          "depth_chart_position": "K",
-          "search_rank": 325
-        }
-      },
-      {
-        "count": 3523,
+        "count": 3644,
         "player": {
           "player_id": "13301",
           "full_name": "Antonio Williams",
@@ -10533,7 +10473,47 @@
         }
       },
       {
-        "count": 3288,
+        "count": 3573,
+        "player": {
+          "player_id": "6528",
+          "full_name": "Joey Slye",
+          "position": "K",
+          "fantasy_positions": [
+            "K"
+          ],
+          "team": "TEN",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 1,
+          "depth_chart_position": "K",
+          "search_rank": 325
+        }
+      },
+      {
+        "count": 3416,
+        "player": {
+          "player_id": "8161",
+          "full_name": "Malik Willis",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "MIA",
+          "status": "Inactive",
+          "injury_status": "IR",
+          "injury_body_part": "Groin",
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 1,
+          "depth_chart_position": "QB",
+          "search_rank": 122
+        }
+      },
+      {
+        "count": 3224,
         "player": {
           "player_id": "13281",
           "full_name": "Jordyn Tyson",
@@ -10553,7 +10533,27 @@
         }
       },
       {
-        "count": 3030,
+        "count": 3038,
+        "player": {
+          "player_id": "4972",
+          "full_name": "Mason Rudolph",
+          "position": "QB",
+          "fantasy_positions": [
+            "QB"
+          ],
+          "team": "PIT",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 1,
+          "depth_chart_position": "QB",
+          "search_rank": 655
+        }
+      },
+      {
+        "count": 2952,
         "player": {
           "player_id": "8154",
           "full_name": "Brian Robinson Jr.",
@@ -10573,47 +10573,7 @@
         }
       },
       {
-        "count": 2985,
-        "player": {
-          "player_id": "11565",
-          "full_name": "J.J. McCarthy",
-          "position": "QB",
-          "fantasy_positions": [
-            "QB"
-          ],
-          "team": "NYG",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 1,
-          "depth_chart_position": "QB",
-          "search_rank": 224
-        }
-      },
-      {
-        "count": 2835,
-        "player": {
-          "player_id": "9482",
-          "full_name": "Michael Mayer",
-          "position": "TE",
-          "fantasy_positions": [
-            "TE"
-          ],
-          "team": "LV",
-          "status": "Active",
-          "injury_status": null,
-          "injury_body_part": null,
-          "injury_notes": null,
-          "practice_participation": null,
-          "depth_chart_order": 2,
-          "depth_chart_position": "TE",
-          "search_rank": 418
-        }
-      },
-      {
-        "count": 2788,
+        "count": 2844,
         "player": {
           "player_id": "12499",
           "full_name": "Elic Ayomanor",
@@ -10633,7 +10593,47 @@
         }
       },
       {
-        "count": 2720,
+        "count": 2709,
+        "player": {
+          "player_id": "9482",
+          "full_name": "Michael Mayer",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "LV",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "TE",
+          "search_rank": 418
+        }
+      },
+      {
+        "count": 2675,
+        "player": {
+          "player_id": "12498",
+          "full_name": "Mason Taylor",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "NYJ",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 1,
+          "depth_chart_position": "TE",
+          "search_rank": 138
+        }
+      },
+      {
+        "count": 2656,
         "player": {
           "player_id": "7567",
           "full_name": "Kenny Gainwell",
@@ -10651,208 +10651,228 @@
           "depth_chart_position": "RB",
           "search_rank": 86
         }
+      },
+      {
+        "count": 2632,
+        "player": {
+          "player_id": "13121",
+          "full_name": "Ben Yurosek",
+          "position": "TE",
+          "fantasy_positions": [
+            "TE"
+          ],
+          "team": "MIN",
+          "status": "Active",
+          "injury_status": null,
+          "injury_body_part": null,
+          "injury_notes": null,
+          "practice_participation": null,
+          "depth_chart_order": 2,
+          "depth_chart_position": "TE",
+          "search_rank": 641
+        }
       }
     ],
     "drops": [
       {
-        "count": 147680,
+        "count": 146200,
         "player_id": "8205"
       },
       {
-        "count": 129766,
+        "count": 125097,
         "player_id": "11729"
       },
       {
-        "count": 66969,
+        "count": 62082,
         "player_id": "10219"
       },
       {
-        "count": 60885,
+        "count": 56385,
         "player_id": "2505"
       },
       {
-        "count": 41670,
+        "count": 40788,
         "player_id": "9480"
       },
       {
-        "count": 36315,
+        "count": 33273,
         "player_id": "6130"
       },
       {
-        "count": 31710,
+        "count": 30016,
         "player_id": "CLE"
       },
       {
-        "count": 30968,
-        "player_id": "9484"
-      },
-      {
-        "count": 30393,
-        "player_id": "13337"
-      },
-      {
-        "count": 29898,
+        "count": 29070,
         "player_id": "12787"
       },
       {
-        "count": 29262,
+        "count": 29000,
+        "player_id": "9484"
+      },
+      {
+        "count": 28143,
+        "player_id": "13337"
+      },
+      {
+        "count": 27438,
         "player_id": "JAX"
       },
       {
-        "count": 23904,
-        "player_id": "11603"
-      },
-      {
-        "count": 23850,
-        "player_id": "11435"
-      },
-      {
-        "count": 23400,
-        "player_id": "9482"
-      },
-      {
-        "count": 22760,
+        "count": 22940,
         "player_id": "4147"
       },
       {
-        "count": 22626,
+        "count": 22671,
+        "player_id": "11435"
+      },
+      {
+        "count": 22362,
+        "player_id": "11603"
+      },
+      {
+        "count": 21636,
+        "player_id": "9482"
+      },
+      {
+        "count": 21168,
         "player_id": "DET"
       },
       {
-        "count": 22435,
-        "player_id": "13322"
-      },
-      {
-        "count": 21920,
+        "count": 20800,
         "player_id": "13269"
       },
       {
-        "count": 21654,
+        "count": 20727,
+        "player_id": "13322"
+      },
+      {
+        "count": 20628,
         "player_id": "3271"
       },
       {
-        "count": 20836,
-        "player_id": "11557"
-      },
-      {
-        "count": 20688,
-        "player_id": "4035"
-      },
-      {
-        "count": 20648,
-        "player_id": "13281"
-      },
-      {
-        "count": 20152,
+        "count": 19784,
         "player_id": "11539"
       },
       {
-        "count": 19212,
+        "count": 19400,
+        "player_id": "4035"
+      },
+      {
+        "count": 19344,
+        "player_id": "13281"
+      },
+      {
+        "count": 18740,
+        "player_id": "11557"
+      },
+      {
+        "count": 18636,
         "player_id": "8111"
       },
       {
-        "count": 18996,
-        "player_id": "LV"
-      },
-      {
-        "count": 18832,
+        "count": 18176,
         "player_id": "6650"
       },
       {
-        "count": 17944,
+        "count": 18132,
+        "player_id": "LV"
+      },
+      {
+        "count": 16376,
         "player_id": "9502"
       },
       {
-        "count": 17395,
-        "player_id": "7553"
-      },
-      {
-        "count": 17288,
-        "player_id": "12524"
-      },
-      {
-        "count": 16722,
+        "count": 16281,
         "player_id": "5012"
       },
       {
-        "count": 16632,
-        "player_id": "11783"
+        "count": 15876,
+        "player_id": "7553"
       },
       {
-        "count": 16320,
-        "player_id": "12491"
+        "count": 15688,
+        "player_id": "12524"
       },
       {
-        "count": 16065,
+        "count": 15610,
         "player_id": "2020"
       },
       {
-        "count": 15944,
-        "player_id": "12545"
+        "count": 15392,
+        "player_id": "11783"
       },
       {
-        "count": 15732,
-        "player_id": "5892"
-      },
-      {
-        "count": 15732,
+        "count": 15003,
         "player_id": "5995"
       },
       {
-        "count": 14994,
+        "count": 14946,
+        "player_id": "12491"
+      },
+      {
+        "count": 14661,
         "player_id": "12718"
       },
       {
-        "count": 14754,
-        "player_id": "11579"
+        "count": 14436,
+        "player_id": "5892"
       },
       {
-        "count": 14490,
-        "player_id": "6083"
-      },
-      {
-        "count": 14465,
-        "player_id": "13285"
-      },
-      {
-        "count": 14454,
-        "player_id": "12540"
-      },
-      {
-        "count": 14355,
-        "player_id": "11624"
-      },
-      {
-        "count": 14120,
+        "count": 14004,
         "player_id": "1945"
       },
       {
-        "count": 13848,
+        "count": 13806,
+        "player_id": "11579"
+      },
+      {
+        "count": 13795,
+        "player_id": "6083"
+      },
+      {
+        "count": 13680,
         "player_id": "12512"
       },
       {
-        "count": 13820,
+        "count": 13470,
         "player_id": "7042"
       },
       {
-        "count": 13672,
+        "count": 13320,
+        "player_id": "12545"
+      },
+      {
+        "count": 13280,
+        "player_id": "13285"
+      },
+      {
+        "count": 13266,
+        "player_id": "11624"
+      },
+      {
+        "count": 13266,
+        "player_id": "12540"
+      },
+      {
+        "count": 12848,
         "player_id": "11625"
       },
       {
-        "count": 13560,
-        "player_id": "12472"
-      },
-      {
-        "count": 13128,
+        "count": 12576,
         "player_id": "13317"
       },
       {
-        "count": 13005,
+        "count": 12456,
         "player_id": "421"
       },
       {
-        "count": 12880,
+        "count": 12257,
         "player_id": "10218"
+      },
+      {
+        "count": 12036,
+        "player_id": "5947"
       }
     ]
   },
